@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **This repository is archived. Its replacement is [sales.demos](https://github.com/ericcames/sales.demos).**
+>
+> sales.demos sets up an Ansible Product Demos environment from the Red Hat Demo Platform in one
+> command. Start with the [README](https://github.com/ericcames/sales.demos#readme).
+>
+> The daily demos for F5, Palo Alto and HashiCorp, and demo.datacenter, were built to load from this
+> repository. It stays readable, so they can still use it, but it gets no more updates. The known
+> problems are in the open issues and will not be fixed here.
+
 The Red Hat Demo Platform
 =========
 
